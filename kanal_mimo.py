@@ -34,6 +34,8 @@ KASUS = {
     6: ("Rayleigh tepi sel, SNR 5 dB",             0.0,    0.0,  5.0, 0.0, None, "outage"),
     7: ("Rayleigh + shadowing log-normal 8 dB",    0.0,    0.0, 15.0, 8.0, None, "outage"),
     8: ("Nakagami-m, m = 2",                       0.0,    0.0, 15.0, 0.0, 2.0,  "outage"),
+    9: ("Rician K = 6 dB berkorelasi",             10**0.6, 0.5, 20.0, 0.0, None, "rata"),
+   10: ("Rayleigh dekat BS, SNR 30 dB",            0.0,    0.0, 30.0, 0.0, None, "outage"),
 }
 
 def antena_ke_sistem(d, l1, w1, B):
