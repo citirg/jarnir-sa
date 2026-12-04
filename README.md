@@ -17,7 +17,7 @@ Propagation Letters*, vol. 19, no. 8, hlm. 1306-1310, 2020.
 | Berkas | Fungsi |
 |---|---|
 | `surrogate_antena.py` | Model pengganti antena: variabel `d`, `l1`, `w1`, pola biner 10x10 -> `S11`, `S12`, objektif `f1`, `f2` |
-| `kanal_mimo.py` | Delapan kasus lingkungan kanal (LOS, Rician, Rayleigh, Nakagami-m) dan biaya `g_env = 1 - C/C_ideal` |
+| `kanal_mimo.py` | Sepuluh kasus lingkungan kanal (LOS, Rician, Rayleigh, Nakagami-m) dan biaya `g_env = 1 - C/C_ideal` |
 | `tubes_reproduce.py` | Eksperimen RS, SA, GA, PSO+BPSO: statistik, uji Wilcoxon, kurva konvergensi, boxplot |
 | `msa_contoh_dosen.py` | Contoh modifikasi SA (tetangga adaptif + reheating) |
 
@@ -55,6 +55,8 @@ Luaran disimpan di `hasil_K<kelompok>/`: `statistik.txt`, `hasil_<skenario>.csv`
 | 6 | Rayleigh di tepi sel | K = 0 | 5 dB | outage 10% |
 | 7 | Rayleigh + shadowing log-normal | sigma = 8 dB | 15 dB | outage 10% |
 | 8 | Nakagami-m | m = 2 | 15 dB | outage 10% |
+| 9 | Rician berkorelasi | K = 6 dB, rho_env = 0,5 | 20 dB | rata-rata |
+| 10 | Rayleigh dekat BS | K = 0 | 30 dB | outage 10% |
 
 ## Menambah modifikasi SA
 
