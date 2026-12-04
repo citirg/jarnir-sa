@@ -229,7 +229,7 @@ if __name__ == "__main__":
     ap.add_argument("--budget", type=int, default=6750)
     ap.add_argument("--algos", nargs="+", default=list(ALGOS))
     ap.add_argument("--skenario", nargs="+", default=["S1", "E"], choices=["S1", "E"])
-    ap.add_argument("--kelompok", type=int, required=True, choices=range(1, 9))
+    ap.add_argument("--kelompok", type=int, required=True, choices=range(1, 11))
     ap.add_argument("--out", default=None)
     a = ap.parse_args(); a.out = a.out or f"hasil_K{a.kelompok}"; os.makedirs(a.out, exist_ok=True)
     teks = [f"kelompok={a.kelompok} runs={a.runs} budget={a.budget}"]
